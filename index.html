@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alex Carter  | Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header/Navbar -->
+    <header class="header">
+        <a href="#" class="logo">Hi Welcome to My World</a>
+        
+        <nav class="navbar">
+            <a href="#home" class="active">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#portfolio">Portfolio</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        
+        <div class="menu-toggle">
+            <i class="fas fa-bars"></i>
+        </div>
+    </header>
+
+    <!-- Home Section -->
+    <section class="home" id="home">
+        <div class="home-content">
+            <h1>Mandava Harshit Babu</h1>
+            <h3>Frontend Developer</h3>
+            <p>A results-oriented developer passionate for solving complex problems across the entire stack. Creates seamless frontend experiences powered by efficient and secure backend APIs. Utilizes the right tool for the task: Python for scripting and backend logic, Java for building reliable microservices, and C to inform efficient algorithm and memory management design, leading to clean and performant code.
+
+</p>
+            <div class="btn-box">
+                <a href="#contact" class="btn">Hire Me</a>
+                <a href="#about" class="btn">Learn More</a>
+            </div>
+        </div>
+        
+        <div class="home-sci">
+            <a href="https://github.com/dashboard"><i class="fab fa-github"></i></a>
+            <a href="https://www.linkedin.com/feed/"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="https://api.whatsapp.com/"><i class="fab fa-whatsapp"></i></a>
+        </div>
+        
+        <div class="home-img">
+            <div class="glowing-circle">
+                <span></span>
+                <span></span>
+                <div class="image">
+                    <img src="images/harshit animated image.jpg " alt="Profile Image">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="about-img">
+            <img src="images/harshit animated image.jpg" alt="About Image">
+        </div>
+        
+        <div class="about-content">
+            <h2 class="heading">About <span>Me</span></h2>
+            <h3>Frontend Developer</h3>
+            <p>With over 5 years of experience in web development, I specialize in creating responsive, user-friendly websites and applications. My passion lies in crafting clean, efficient code and designing intuitive user interfaces that deliver exceptional user experiences.</p>
+            
+            <div class="tab-titles">
+                <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+                <p class="tab-links" onclick="opentab('experience')">Experience</p>
+                <p class="tab-links" onclick="opentab('education')">Education</p>
+            </div>
+            
+           <div class="tab-contents active-tab" id="skills">
+    <div class="skills-container">
+        <div class="skill">
+            <div class="skill-header">
+                <span>HTML</span>
+                <span class="skill-percentage">55%</span>
+            </div>
+            <div class="skill-bar">
+                <div class="skill-progress" data-width="55%"></div>
+            </div>
+        </div>
+        <div class="skill">
+            <div class="skill-header">
+                <span>CSS</span>
+                <span class="skill-percentage">55%</span>
+            </div>
+            <div class="skill-bar">
+                <div class="skill-progress" data-width="55%"></div>
+            </div>
+        </div>
+        <div class="skill">
+            <div class="skill-header">
+                <span>JavaScript</span>
+                <span class="skill-percentage">50%</span>
+            </div>
+            <div class="skill-bar">
+                <div class="skill-progress" data-width="50%"></div>
+            </div>
+        </div>
+        <div class="skill">
+            <div class="skill-header">
+                <span>React</span>
+                <span class="skill-percentage">75%</span>
+            </div>
+            <div class="skill-bar">
+                <div class="skill-progress" data-width="75%"></div>
+            </div>
+        </div>
+        <div class="skill">
+            <div class="skill-header">
+                <span>Engineering Drawing</span>
+                <span class="skill-percentage">69%</span>
+            </div>
+            <div class="skill-bar">
+                <div class="skill-progress" data-width="69%"></div>
+            </div>
+        </div>
+        <div class="skill">
+            <div class="skill-header">
+                <span>Figma</span>
+                <span class="skill-percentage">70%</span>
+            </div>
+            <div class="skill-bar">
+                <div class="skill-progress" data-width="70%"></div>
+            </div>
+        </div>
+    </div>
+</div>
+
+            
+            <div class="tab-contents" id="experience">
+                <ul>
+                    <li>
+                        <span>2021 - Present</span>
+                        <h3>Senior Frontend Developer - TechSolutions Inc.</h3>
+                        <p>Lead the frontend development team, implemented React architecture, improved performance by 40%.</p>
+                    </li>
+                    <li>
+                        <span>2019 - 2021</span>
+                        <h3>Frontend Developer - WebCraft Studios</h3>
+                        <p>Developed responsive websites and web applications for various clients across industries.</p>
+                    </li>
+                </ul>
+            </div>
+            
+            <div class="tab-contents" id="education">
+                <ul>
+                    <li>
+                        <span>2015 - 2019</span>
+                        <h3>BSc in Computer Science - State University</h3>
+                        <p>Graduated with honors, specialized in Human-Computer Interaction.</p>
+                    </li>
+                    <li>
+                        <span>2019</span>
+                        <h3>Advanced JavaScript - Udemy</h3>
+                        <p>Completed comprehensive course on modern JavaScript techniques.</p>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <h2 class="heading">My <span>Services</span></h2>
+        
+        <div class="services-container">
+            <div class="services-box">
+                <i class="fas fa-code"></i>
+                <h3>Web Development</h3>
+                <p>Custom website development with clean, maintainable code and responsive design principles.</p>
+                <a href="#" class="btn">Read More</a>
+            </div>
+            
+            <div class="services-box">
+                <i class="fas fa-paint-brush"></i>
+                <h3>UI/UX Design</h3>
+                <p>User-centered design approach creating intuitive interfaces that enhance user experience.</p>
+                <a href="#" class="btn">Read More</a>
+            </div>
+            
+            <div class="services-box">
+                <i class="fas fa-mobile-alt"></i>
+                <h3>App Development</h3>
+                <p>Building cross-platform mobile applications with React Native for consistent performance.</p>
+                <a href="#" class="btn">Read More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section class="portfolio" id="portfolio">
+        <h2 class="heading">Latest <span>Projects</span></h2>
+        
+        <div class="portfolio-container">
+            <div class="portfolio-box">
+                <img src="https://via.placeholder.com/600x400" alt="Project 1">
+                <div class="portfolio-layer">
+                    <h4>E-commerce Platform</h4>
+                    <p>Full-featured online store with cart functionality and payment integration.</p>
+                    <div class="tech-used">
+                        <span>React</span>
+                        <span>Node.js</span>
+                        <span>MongoDB</span>
+                    </div>
+                    <a href="#"><i class="fas fa-external-link-alt"></i></a>
+                </div>
+            </div>
+            
+            <div class="portfolio-box">
+                <img src="https://via.placeholder.com/600x400" alt="Project 2">
+                <div class="portfolio-layer">
+                    <h4>Task Management App</h4>
+                    <p>Productivity application with drag-and-drop interface and team collaboration.</p>
+                    <div class="tech-used">
+                        <span>Vue.js</span>
+                        <span>Firebase</span>
+                    </div>
+                    <a href="#"><i class="fas fa-external-link-alt"></i></a>
+                </div>
+            </div>
+            
+            <div class="portfolio-box">
+                <img src="https://via.placeholder.com/600x400" alt="Project 3">
+                <div class="portfolio-layer">
+                    <h4>Health & Fitness Tracker</h4>
+                    <p>Mobile app for tracking workouts, nutrition, and health metrics.</p>
+                    <div class="tech-used">
+                        <span>React Native</span>
+                        <span>GraphQL</span>
+                    </div>
+                    <a href="#"><i class="fas fa-external-link-alt"></i></a>
+                </div>
+            </div>
+            
+            <div class="portfolio-box">
+                <img src="https://via.placeholder.com/600x400" alt="Project 4">
+                <div class="portfolio-layer">
+                    <h4>Corporate Website</h4>
+                    <p>Modern, responsive website for a financial services company.</p>
+                    <div class="tech-used">
+                        <span>HTML/CSS</span>
+                        <span>JavaScript</span>
+                    </div>
+                    <a href="#"><i class="fas fa-external-link-alt"></i></a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="btn-box">
+            <a href="#" class="btn">View All Projects</a>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <h2 class="heading">Contact <span>Me!</span></h2>
+        
+        <form action="#" id="contact-form">
+            <div class="input-box">
+                <div class="input-field">
+                    <input type="text" placeholder="Full Name" id="name" required>
+                    <span class="focus"></span>
+                </div>
+                <div class="input-field">
+                    <input type="email" placeholder="Email Address" id="email" required>
+                    <span class="focus"></span>
+                </div>
+            </div>
+            
+            <div class="input-box">
+                <div class="input-field">
+                    <input type="tel" placeholder="Phone Number" id="phone">
+                    <span class="focus"></span>
+                </div>
+                <div class="input-field">
+                    <input type="text" placeholder="Email Subject" id="subject" required>
+                    <span class="focus"></span>
+                </div>
+            </div>
+            
+            <div class="textarea-field">
+                <textarea id="message" cols="30" rows="10" placeholder="Your Message" required></textarea>
+                <span class="focus"></span>
+            </div>
+            
+            <div class="form-status" id="form-status"></div>
+            
+            <button type="submit" class="btn">Send Message</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-text">
+            <p>Copyright &copy; 2023 by Alex Carter | All Rights Reserved.</p>
+        </div>
+        
+        <div class="footer-iconTop">
+            <a href="#home"><i class="fas fa-arrow-up"></i></a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
